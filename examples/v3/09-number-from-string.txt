@@ -1,0 +1,6 @@
+"" refused
+" " refused
+"12" 12
+"12abc" refused
+"NaN" NaN
+"Infinity" Infinity

@@ -1,0 +1,4 @@
+Date         read
+DateTimeUtc  read
+BigInt       read
+URL          read

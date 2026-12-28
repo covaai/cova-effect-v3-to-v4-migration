@@ -1,0 +1,3 @@
+left as it was:        [ [], [ undefined, undefined, undefined, undefined, undefined ] ]
+names in the old order: { refused: [ 4, 5 ], allowed: [ 1, 2, 3 ] }
+version 4's order:      { allowed: [ 4, 5 ], refused: [ 1, 2, 3 ] }

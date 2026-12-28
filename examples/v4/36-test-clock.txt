@@ -1,0 +1,2 @@
+as it was:         the job started at undefined | finished: false
+waits for a signal: the job started at 0 | finished: true

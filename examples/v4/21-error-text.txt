@@ -1,0 +1,3 @@
+message: ""
+encoded: {"_tag":"Refused","reason":"the room is taken"}
+with a message of its own: "the room is taken"

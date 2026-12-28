@@ -1,0 +1,4 @@
+array, left as it was:  []
+array, Result:          [ 4, 8 ]
+stream, left as it was: []
+stream, Filter:         [ 4, 8 ]

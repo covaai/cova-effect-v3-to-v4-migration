@@ -1,0 +1,4 @@
+my logger: saved
+Logger.layer([mine]), lines on the span:               0
+my logger: saved
+Logger.layer([mine, tracerLogger]), lines on the span: 1

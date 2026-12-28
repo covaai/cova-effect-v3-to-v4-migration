@@ -1,0 +1,2 @@
+read once:          first
+changed, read again: second

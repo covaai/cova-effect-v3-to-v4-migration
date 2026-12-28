@@ -1,0 +1,1 @@
+{"$schema":"http://json-schema.org/draft-07/schema#","type":"string","description":"a string matching the pattern ^[A-Z]{3}$","pattern":"^[A-Z]{3}$"}

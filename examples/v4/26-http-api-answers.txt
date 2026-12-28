@@ -1,0 +1,5 @@
+id=1: 204 ""
+id=2: 404 "{\"_tag\":\"NotFound\"}"
+id=x: 400 ""
+changed, id=2: 404 ""
+changed, id=x: 400 "{\"detail\":\"Request validation failed\",\"errors\":[{\"path\":[\"query\",\"id\"],\"message\":\"Expected a finite number\"}],\"type\":\"about:blank\",\"status\":400,\"title\":\"Bad Request\"}"

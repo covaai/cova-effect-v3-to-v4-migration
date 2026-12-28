@@ -1,0 +1,4 @@
+GREETING, required:        fails: ConfigError(SchemaError(Expected string
+  at ["GREETING"]))
+GREETING, with a default:  "hello"
+RETRIES, a whole number:   3

@@ -1,0 +1,2 @@
+left as it was: { id: 'a' }
+StructWithRest: { id: 'a', colour: 'red' }

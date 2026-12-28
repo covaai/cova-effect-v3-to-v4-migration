@@ -1,0 +1,12 @@
+Number, from an HTTP answer
+  {"price":12} 12
+  {"price":"NaN"} NaN
+  {"price":"Infinity"} Infinity
+Finite, from an HTTP answer
+  {"price":12} 12
+  {"price":"NaN"} refused
+  {"price":"Infinity"} refused
+Number, with Schema.fromJsonString
+  {"price":12} 12
+  {"price":"NaN"} refused
+  {"price":"Infinity"} refused

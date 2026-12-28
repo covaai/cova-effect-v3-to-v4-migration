@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "effect": "4.2.2",
+    "effect-v3": "npm:effect@3.22.6"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15"
+  }
+}

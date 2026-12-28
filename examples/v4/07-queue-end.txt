@@ -1,0 +1,3 @@
+a reader is waiting:      Failure [ 'Interrupt' ]
+read after the shutdown:  Failure [ 'Interrupt' ]
+ended with Queue.end:     Success [ 'first', 'last' ]

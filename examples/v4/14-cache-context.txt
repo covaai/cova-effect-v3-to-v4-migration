@@ -1,0 +1,9 @@
+left as it was
+  the first caller reads French:  welcome in French
+  the second caller reads German: welcome in French
+the lookup sets the language
+  the first caller reads French:  welcome in English
+  the second caller reads German: welcome in English
+the language is part of the key
+  the first caller reads French:  welcome in French
+  the second caller reads German: welcome in German

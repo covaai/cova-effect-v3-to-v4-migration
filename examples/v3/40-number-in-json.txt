@@ -1,0 +1,3 @@
+{"price":12} 12
+{"price":"NaN"} refused
+{"price":"Infinity"} refused

@@ -1,0 +1,1 @@
+nextIntBetween(0, 3) gave: [ 0, 1, 2 ]

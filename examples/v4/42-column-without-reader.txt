@@ -1,0 +1,2 @@
+tsvector:          fails: Cannot decode a value of type OID 3614
+cast to text first: 'one':1

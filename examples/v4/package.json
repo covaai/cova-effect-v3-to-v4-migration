@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "types": "tsc"
+  },
+  "dependencies": {
+    "@effect/sql-pg": "4.2.2",
+    "effect": "4.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}

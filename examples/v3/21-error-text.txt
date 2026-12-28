@@ -1,0 +1,2 @@
+message: "{ \"reason\": \"the room is taken\" }"
+encoded: {"reason":"the room is taken","_tag":"Refused"}

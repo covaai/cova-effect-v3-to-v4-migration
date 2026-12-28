@@ -1,0 +1,2 @@
+currentTimeNanos:   60
+monotonicTimeNanos: 0

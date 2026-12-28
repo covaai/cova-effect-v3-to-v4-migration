@@ -1,0 +1,2 @@
+/^[A-Z]{3}$/:  {"type":"string"}
+/^[A-Z]{3}$/u: {"type":"string","pattern":"^[A-Z]{3}$"}

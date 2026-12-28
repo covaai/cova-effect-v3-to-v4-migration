@@ -1,0 +1,2 @@
+findOne:       Failure Cause([Fail(NoSuchElementError)])
+findOneOption: Success none()

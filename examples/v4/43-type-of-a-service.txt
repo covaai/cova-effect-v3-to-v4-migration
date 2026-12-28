@@ -1,0 +1,2 @@
+InstanceType<typeof Rooms> is any: true
+Rooms["Service"] is any:          false

@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm install --prefix v3 && npm install --prefix v4 && npm install --prefix both",
+    "pair": "node pair.mjs",
+    "both": "cd both && node --import tsx two-versions.ts",
+    "types": "npm run types --prefix v3 && npm run types --prefix v4"
+  }
+}

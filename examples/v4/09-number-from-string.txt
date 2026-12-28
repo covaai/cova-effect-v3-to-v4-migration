@@ -1,0 +1,7 @@
+text NumberFromString FiniteFromString blank refused
+"" 0 0 refused
+" " 0 0 refused
+"12" 12 12 12
+"12abc" NaN refused refused
+"NaN" NaN refused refused
+"Infinity" Infinity refused refused

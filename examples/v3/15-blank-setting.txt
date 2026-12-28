@@ -1,0 +1,3 @@
+GREETING, required:        ""
+GREETING, with a default:  ""
+RETRIES, a whole number:   0

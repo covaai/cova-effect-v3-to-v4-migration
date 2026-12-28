@@ -1,0 +1,5 @@
+undefined given: {"name":"Blue room","closedUntil":null}
+key left out:    {"name":"Blue room"}
+optionalKey:     {"name":"Blue room"}
+null for name:   { name: undefined }
+... optionalKey: refused

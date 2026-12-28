@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t">
+<title id="t">Type errors over time. None on version 3. 283,540 on 17 December, when the version is changed. 84,839 on 18 December, 50,237 on 19 December, 30,253 on 20 December, 1,605 on 21 December, and zero on 22 December.</title>
+<style>
+text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #250A63; }
+.sub { fill: #5D5773; } .name, .strong { font-weight: 600; } .big { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-variant-numeric: lining-nums; }
+.name, .halo { paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.rule { stroke: #E3DFEE; stroke-width: 1.2px; } .axis { stroke: #250A63; stroke-width: 1.5px; } .here2 { stroke: #9A96AD; }
+.area { fill: #F0ECFD; shape-rendering: crispEdges; } .line { fill: none; stroke: #4F46E5; stroke-width: 2.6px; stroke-linejoin: round; }
+.pt { fill: #ffffff; stroke: #4F46E5; stroke-width: 1.8px; } .after { fill: #4F46E5; } .before { fill: #B4B1C3; }
+.now { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .in { animation: in 0.3s ease-out backwards; }
+  .pen { stroke-dasharray: 1.01 1.01; animation: pen 0.4s linear backwards; }
+  .grow { transform-box: fill-box; transform-origin: 0 50%; animation: grow 5s linear backwards; }
+  .now { animation: now 1s linear; }
+}
+@keyframes in { from { opacity: 0; } }
+@keyframes pen { from { stroke-dashoffset: 1.015; } to { stroke-dashoffset: 0; } }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes now { from, to { opacity: 1; } }
+</style><line class="axis" x1="98" x2="842" y1="312" y2="312"/>
+<text x="90" y="316" class="sub" text-anchor="end" font-size="13.5">0</text>
+<line class="rule" x1="98" x2="842" y1="214.7" y2="214.7"/>
+<text x="90" y="218.7" class="sub" text-anchor="end" font-size="13.5">100,000</text>
+<line class="rule" x1="98" x2="842" y1="117.3" y2="117.3"/>
+<text x="90" y="121.3" class="sub" text-anchor="end" font-size="13.5">200,000</text>
+<line class="rule" x1="98" x2="842" y1="20" y2="20"/>
+<text x="90" y="24" class="sub" text-anchor="end" font-size="13.5">300,000</text>
+<line class="rule" x1="237.5" x2="237.5" y1="20" y2="312"/>
+<line class="rule" x1="377" x2="377" y1="20" y2="312"/>
+<line class="rule" x1="516.5" x2="516.5" y1="20" y2="312"/>
+<line class="rule" x1="656" x2="656" y1="20" y2="312"/>
+<line class="rule" x1="795.5" x2="795.5" y1="20" y2="312"/>
+<text x="167.8" y="331" class="sub" text-anchor="middle" font-size="13.5">17 December</text>
+<text x="307.3" y="331" class="sub" text-anchor="middle" font-size="13.5">18 December</text>
+<text x="446.8" y="331" class="sub" text-anchor="middle" font-size="13.5">19 December</text>
+<text x="586.3" y="331" class="sub" text-anchor="middle" font-size="13.5">20 December</text>
+<text x="725.8" y="331" class="sub" text-anchor="middle" font-size="13.5">21 December</text>
+<path class="area in" d="M221.6 36 L247.3 85.9 V312 H221.6 Z" style="animation-delay:2.24s"/>
+<path class="area in" d="M247.3 85.9 L267.5 123.5 V312 H247.3 Z" style="animation-delay:2.88s"/>
+<path class="area in" d="M267.5 123.5 L279.5 124 V312 H267.5 Z" style="animation-delay:3.52s"/>
+<path class="area in" d="M279.5 124 L295.4 124.2 V312 H279.5 Z" style="animation-delay:3.69s"/>
+<path class="area in" d="M295.4 124.2 L330.6 209.1 V312 H295.4 Z" style="animation-delay:3.86s"/>
+<path class="area in" d="M330.6 209.1 L334.1 211.5 V312 H330.6 Z" style="animation-delay:4.50s"/>
+<path class="area in" d="M334.1 211.5 L342.4 229.4 V312 H334.1 Z" style="animation-delay:4.67s"/>
+<path class="area in" d="M342.4 229.4 L419.5 233.1 V312 H342.4 Z" style="animation-delay:5.31s"/>
+<path class="area in" d="M419.5 233.1 L429.4 233.9 V312 H419.5 Z" style="animation-delay:5.48s"/>
+<path class="area in" d="M429.4 233.9 L460.5 234.5 V312 H429.4 Z" style="animation-delay:5.65s"/>
+<path class="area in" d="M460.5 234.5 L496.2 263.1 V312 H460.5 Z" style="animation-delay:5.82s"/>
+<path class="area in" d="M496.2 263.1 L556.8 271.6 V312 H496.2 Z" style="animation-delay:6.46s"/>
+<path class="area in" d="M556.8 271.6 L574 282 V312 H556.8 Z" style="animation-delay:6.63s"/>
+<path class="area in" d="M574 282 L580.7 282.6 V312 H574 Z" style="animation-delay:7.27s"/>
+<path class="area in" d="M580.7 282.6 L671.6 295.8 V312 H580.7 Z" style="animation-delay:7.44s"/>
+<path class="area in" d="M671.6 295.8 L746.4 295.8 V312 H671.6 Z" style="animation-delay:8.08s"/>
+<path class="area in" d="M746.4 295.8 L755.3 295.8 V312 H746.4 Z" style="animation-delay:8.25s"/>
+<path class="area in" d="M755.3 295.8 L759.7 306.2 V312 H755.3 Z" style="animation-delay:8.42s"/>
+<path class="area in" d="M759.7 306.2 L762 306.4 V312 H759.7 Z" style="animation-delay:9.06s"/>
+<path class="area in" d="M762 306.4 L765.7 306.6 V312 H762 Z" style="animation-delay:9.23s"/>
+<path class="area in" d="M765.7 306.6 L766.3 307 V312 H765.7 Z" style="animation-delay:9.40s"/>
+<path class="area in" d="M766.3 307 L767.5 307.1 V312 H766.3 Z" style="animation-delay:9.57s"/>
+<path class="area in" d="M767.5 307.1 L770.7 307.3 V312 H767.5 Z" style="animation-delay:9.74s"/>
+<path class="area in" d="M770.7 307.3 L781.5 310.4 V312 H770.7 Z" style="animation-delay:9.91s"/>
+<path class="area in" d="M781.5 310.4 L786.9 311.2 V312 H781.5 Z" style="animation-delay:10.08s"/>
+<path class="area in" d="M786.9 311.2 L789.5 311.4 V312 H786.9 Z" style="animation-delay:10.25s"/>
+<path class="area in" d="M789.5 311.4 L790.7 311.7 V312 H789.5 Z" style="animation-delay:10.42s"/>
+<path class="area in" d="M790.7 311.7 L794 312 V312 H790.7 Z" style="animation-delay:10.59s"/>
+<path class="area in" d="M794 312 L796.2 312 V312 H794 Z" style="animation-delay:10.76s"/>
+<path class="line pen" d="M129.3 312 L221.6 312 L221.6 36" pathLength="1" style="animation-delay:1.60s;animation-duration:0.42s"/>
+<path class="line pen" d="M221.6 36 L247.3 85.9" pathLength="1" style="animation-delay:2.24s;animation-duration:0.42s"/>
+<path class="line pen" d="M247.3 85.9 L267.5 123.5" pathLength="1" style="animation-delay:2.88s;animation-duration:0.42s"/>
+<path class="line pen" d="M267.5 123.5 L279.5 124" pathLength="1" style="animation-delay:3.52s;animation-duration:0.17s"/>
+<path class="line pen" d="M279.5 124 L295.4 124.2" pathLength="1" style="animation-delay:3.69s;animation-duration:0.17s"/>
+<path class="line pen" d="M295.4 124.2 L330.6 209.1" pathLength="1" style="animation-delay:3.86s;animation-duration:0.42s"/>
+<path class="line pen" d="M330.6 209.1 L334.1 211.5" pathLength="1" style="animation-delay:4.50s;animation-duration:0.17s"/>
+<path class="line pen" d="M334.1 211.5 L342.4 229.4" pathLength="1" style="animation-delay:4.67s;animation-duration:0.42s"/>
+<path class="line pen" d="M342.4 229.4 L419.5 233.1" pathLength="1" style="animation-delay:5.31s;animation-duration:0.17s"/>
+<path class="line pen" d="M419.5 233.1 L429.4 233.9" pathLength="1" style="animation-delay:5.48s;animation-duration:0.17s"/>
+<path class="line pen" d="M429.4 233.9 L460.5 234.5" pathLength="1" style="animation-delay:5.65s;animation-duration:0.17s"/>
+<path class="line pen" d="M460.5 234.5 L496.2 263.1" pathLength="1" style="animation-delay:5.82s;animation-duration:0.42s"/>
+<path class="line pen" d="M496.2 263.1 L556.8 271.6" pathLength="1" style="animation-delay:6.46s;animation-duration:0.17s"/>
+<path class="line pen" d="M556.8 271.6 L574 282" pathLength="1" style="animation-delay:6.63s;animation-duration:0.42s"/>
+<path class="line pen" d="M574 282 L580.7 282.6" pathLength="1" style="animation-delay:7.27s;animation-duration:0.17s"/>
+<path class="line pen" d="M580.7 282.6 L671.6 295.8" pathLength="1" style="animation-delay:7.44s;animation-duration:0.42s"/>
+<path class="line pen" d="M671.6 295.8 L746.4 295.8" pathLength="1" style="animation-delay:8.08s;animation-duration:0.17s"/>
+<path class="line pen" d="M746.4 295.8 L755.3 295.8" pathLength="1" style="animation-delay:8.25s;animation-duration:0.17s"/>
+<path class="line pen" d="M755.3 295.8 L759.7 306.2" pathLength="1" style="animation-delay:8.42s;animation-duration:0.42s"/>
+<path class="line pen" d="M759.7 306.2 L762 306.4" pathLength="1" style="animation-delay:9.06s;animation-duration:0.17s"/>
+<path class="line pen" d="M762 306.4 L765.7 306.6" pathLength="1" style="animation-delay:9.23s;animation-duration:0.17s"/>
+<path class="line pen" d="M765.7 306.6 L766.3 307" pathLength="1" style="animation-delay:9.40s;animation-duration:0.17s"/>
+<path class="line pen" d="M766.3 307 L767.5 307.1" pathLength="1" style="animation-delay:9.57s;animation-duration:0.17s"/>
+<path class="line pen" d="M767.5 307.1 L770.7 307.3" pathLength="1" style="animation-delay:9.74s;animation-duration:0.17s"/>
+<path class="line pen" d="M770.7 307.3 L781.5 310.4" pathLength="1" style="animation-delay:9.91s;animation-duration:0.17s"/>
+<path class="line pen" d="M781.5 310.4 L786.9 311.2" pathLength="1" style="animation-delay:10.08s;animation-duration:0.17s"/>
+<path class="line pen" d="M786.9 311.2 L789.5 311.4" pathLength="1" style="animation-delay:10.25s;animation-duration:0.17s"/>
+<path class="line pen" d="M789.5 311.4 L790.7 311.7" pathLength="1" style="animation-delay:10.42s;animation-duration:0.17s"/>
+<path class="line pen" d="M790.7 311.7 L794 312" pathLength="1" style="animation-delay:10.59s;animation-duration:0.17s"/>
+<path class="line pen" d="M794 312 L796.2 312" pathLength="1" style="animation-delay:10.76s;animation-duration:0.42s"/>
+<rect class="bar grow after" x="235.6" y="346" width="546" height="9" style="animation-delay:0.70s;animation-duration:9.21s"/>
+<text x="90" y="355" class="sub" text-anchor="end" font-size="13.5">Codemods</text>
+<rect class="bar grow before" x="255.9" y="366" width="540.3" height="9" style="animation-delay:0.70s;animation-duration:10.06s"/>
+<text x="90" y="375" class="sub" text-anchor="end" font-size="13.5">Case by case</text>
+<g class="rise in" style="animation-delay:2.53s"><text x="259.3" y="90.9" class="name" text-anchor="start" font-size="13.5">Tracing, and the setup of our tests</text></g>
+<g class="rise in" style="animation-delay:3.17s"><text x="281.5" y="113.5" class="name" text-anchor="start" font-size="13.5">Import lines</text></g>
+<g class="rise in" style="animation-delay:4.15s"><text x="342.6" y="204.1" class="name" text-anchor="start" font-size="13.5">Services, and renamed functions</text></g>
+<g class="rise in" style="animation-delay:6.11s"><text x="504.2" y="253.1" class="name" text-anchor="start" font-size="13.5">RPC routes, and eight more</text></g>
+<g class="rise in" style="animation-delay:6.92s"><text x="582" y="271" class="name" text-anchor="start" font-size="13.5">Tests, log levels</text></g>
+<g class="rise in" style="animation-delay:8.71s"><line class="here2" x1="759.7" x2="759.7" y1="300.2" y2="223.2"/><text x="845.7" y="218.2" class="name" text-anchor="end" font-size="13.5">One run of two codemods</text></g>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:0s;animation-duration:1.60s">0</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:1.60s;animation-duration:0.64s">283,540</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:2.24s;animation-duration:0.64s">232,281</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:2.88s;animation-duration:0.64s">193,675</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:3.52s;animation-duration:0.17s">193,115</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:3.69s;animation-duration:0.17s">192,983</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:3.86s;animation-duration:0.64s">105,696</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:4.50s;animation-duration:0.17s">103,261</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:4.67s;animation-duration:0.64s">84,839</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:5.31s;animation-duration:0.17s">81,095</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:5.48s;animation-duration:0.17s">80,257</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:5.65s;animation-duration:0.17s">79,591</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:5.82s;animation-duration:0.64s">50,237</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:6.46s;animation-duration:0.17s">41,502</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:6.63s;animation-duration:0.64s">30,839</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:7.27s;animation-duration:0.17s">30,253</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:7.44s;animation-duration:0.64s">16,621</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:8.08s;animation-duration:0.17s">16,616</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:8.25s;animation-duration:0.17s">16,618</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:8.42s;animation-duration:0.64s">5,926</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:9.06s;animation-duration:0.17s">5,766</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:9.23s;animation-duration:0.17s">5,560</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:9.40s;animation-duration:0.17s">5,144</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:9.57s;animation-duration:0.17s">5,011</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:9.74s;animation-duration:0.17s">4,832</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:9.91s;animation-duration:0.17s">1,605</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:10.08s;animation-duration:0.17s">871</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:10.25s;animation-duration:0.17s">581</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:10.42s;animation-duration:0.17s">304</text>
+<text x="842" y="78" class="now big halo" text-anchor="end" font-size="52" style="animation-delay:10.59s;animation-duration:0.17s">37</text>
+<text x="842" y="78" class="in big halo" text-anchor="end" font-size="52" style="animation-delay:10.76s;animation-duration:1ms">0</text>
+<text x="842" y="101.4" class="sub halo" text-anchor="end" font-size="14.5">type errors</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:0s;animation-duration:1.60s">17 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:1.60s;animation-duration:0.64s">17 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:2.24s;animation-duration:0.64s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:2.88s;animation-duration:0.64s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:3.52s;animation-duration:0.17s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:3.69s;animation-duration:0.17s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:3.86s;animation-duration:0.64s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:4.50s;animation-duration:0.17s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:4.67s;animation-duration:0.64s">18 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:5.31s;animation-duration:0.17s">19 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:5.48s;animation-duration:0.17s">19 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:5.65s;animation-duration:0.17s">19 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:5.82s;animation-duration:0.64s">19 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:6.46s;animation-duration:0.17s">20 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:6.63s;animation-duration:0.64s">20 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:7.27s;animation-duration:0.17s">20 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:7.44s;animation-duration:0.64s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:8.08s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:8.25s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:8.42s;animation-duration:0.64s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:9.06s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:9.23s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:9.40s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:9.57s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:9.74s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:9.91s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:10.08s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:10.25s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:10.42s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="now sub halo" text-anchor="end" font-size="14.5" style="animation-delay:10.59s;animation-duration:0.17s">21 December</text>
+<text x="842" y="120.9" class="in sub halo" text-anchor="end" font-size="14.5" style="animation-delay:10.76s;animation-duration:1ms">22 December</text>
+
+<circle class="pt in" cx="129.3" cy="312" r="3.6" style="animation-delay:0.70s"></circle>
+<circle class="pt in" style="animation-delay:1.89s" cx="221.6" cy="36" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:2.53s" cx="247.3" cy="85.9" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:3.17s" cx="267.5" cy="123.5" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:3.64s" cx="279.5" cy="124" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:3.81s" cx="295.4" cy="124.2" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:4.15s" cx="330.6" cy="209.1" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:4.62s" cx="334.1" cy="211.5" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:4.96s" cx="342.4" cy="229.4" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:5.43s" cx="419.5" cy="233.1" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:5.60s" cx="429.4" cy="233.9" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:5.77s" cx="460.5" cy="234.5" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:6.11s" cx="496.2" cy="263.1" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:6.58s" cx="556.8" cy="271.6" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:6.92s" cx="574" cy="282" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:7.39s" cx="580.7" cy="282.6" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:7.73s" cx="671.6" cy="295.8" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:8.20s" cx="746.4" cy="295.8" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:8.37s" cx="755.3" cy="295.8" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:8.71s" cx="759.7" cy="306.2" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:9.18s" cx="762" cy="306.4" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:9.35s" cx="765.7" cy="306.6" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:9.52s" cx="766.3" cy="307" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:9.69s" cx="767.5" cy="307.1" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:9.86s" cx="770.7" cy="307.3" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:10.03s" cx="781.5" cy="310.4" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:10.20s" cx="786.9" cy="311.2" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:10.37s" cx="789.5" cy="311.4" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:10.54s" cx="790.7" cy="311.7" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:10.71s" cx="794" cy="312" r="3.6"></circle>
+<circle class="pt in" style="animation-delay:11.05s" cx="796.2" cy="312" r="3.6"></circle>
+
+<text x="235.6" y="41" class="rise acc strong in" style="animation-delay:1.89s" text-anchor="start" font-size="15">283,540</text>
+<text x="305.6" y="41" class="rise name in" style="animation-delay:1.89s" text-anchor="start" font-size="13.5">The version is changed</text>
+<text x="129.3" y="300" class="rise name in" text-anchor="start" font-size="13.5" style="animation-delay:0.70s">Version 3: 0</text>
+<text x="808.2" y="300" class="rise acc strong in" style="animation-delay:11.05s" text-anchor="start" font-size="15">0</text>
+</svg>

@@ -1,0 +1,2 @@
+on the wire: {"name":"Blue room"}
+null for name: refused

@@ -1,0 +1,27 @@
+import { DateTime, Effect as Fx, Random } from "effect"
+
+// catchAll in a comment, and a catchAll of somebody else's, stay as they are
+const other = { catchAll: () => "mine" }
+
+export const pick = (names: ReadonlyArray<string>) =>
+  Random.nextIntBetween(0, names.length).pipe(
+    Fx.map((index) => names[index]),
+    Fx.tap(Fx.fork(Fx.log("picked"))),
+    Fx.catchAll(() => Fx.succeed(other.catchAll()))
+  )
+
+export const later = [0, 9].map(Random.nextIntBetween)
+
+export const opens = (midnight: DateTime.Zoned) => DateTime.add(midnight, { hours: 9 })
+
+// In these the name is this file's own, and hides the import
+export const mine = (Fx: { catchAll: number }) => Fx.catchAll
+export const total = (list: ReadonlyArray<{ catchAll: number }>) => {
+  let sum = 0
+  for (const Fx of list) sum += Fx.catchAll
+  return sum
+}
+export const first = ({ Fx }: { Fx: { catchAll: number } }) => {
+  const { DateTime } = { DateTime: { add: 1 } }
+  return Fx.catchAll + DateTime.add
+}

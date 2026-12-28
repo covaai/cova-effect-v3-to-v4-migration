@@ -1,0 +1,4 @@
+Equal.equals:         true
+left by Array.dedupe: 1
+held by a HashSet:    1
+left when compared by reference: 2

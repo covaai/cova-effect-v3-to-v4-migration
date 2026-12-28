@@ -1,0 +1,2 @@
+a plain object: refused: Expected Invoice
+an instance:    { total: 12 }

@@ -1,0 +1,2 @@
+left as it was:        [ 0, 1, 2, 3 ]
+with { halfOpen: true }: [ 0, 1, 2 ]

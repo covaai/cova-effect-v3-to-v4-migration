@@ -1,0 +1,6 @@
+bigint       '42'
+numeric      '19.95'
+real         0.7
+date         2026-10-04T00:00:00.000Z
+time         '09:00:00'
+timestamptz  2026-10-04T09:00:00.123Z

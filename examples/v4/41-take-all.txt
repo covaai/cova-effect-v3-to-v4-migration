@@ -1,0 +1,3 @@
+takeAll on an empty queue: still waiting after 50 ms
+clear on an empty queue:   []
+clear on a queue with two: [ 'a', 'b' ]

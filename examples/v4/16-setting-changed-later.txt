@@ -1,0 +1,3 @@
+read once:            first
+changed, read again:  first
+from its own provider: second

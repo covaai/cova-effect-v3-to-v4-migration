@@ -1,0 +1,1 @@
+InstanceType<typeof Rooms> is any: false

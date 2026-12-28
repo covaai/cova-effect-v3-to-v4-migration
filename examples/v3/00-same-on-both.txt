@@ -1,0 +1,1 @@
+red is booked | blue is taken | Failure | start, done

@@ -1,0 +1,4 @@
+forkDetach:             answer | the forked work had run: false
+forkDetach:             after waiting for the fiber: true
+startImmediately: true: answer | the forked work had run: true
+startImmediately: true: after waiting for the fiber: true

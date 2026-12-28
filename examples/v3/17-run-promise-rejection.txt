@@ -1,0 +1,2 @@
+instanceof NotFound: false
+name: (FiberFailure) NotFound

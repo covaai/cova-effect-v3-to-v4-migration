@@ -1,0 +1,2 @@
+a reader is waiting:      Success [ 'first', 'last' ]
+read after the shutdown:  Success []

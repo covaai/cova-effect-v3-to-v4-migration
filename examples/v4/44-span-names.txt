@@ -1,0 +1,9 @@
+HTTP client, 200: "GET"                ends well  headers: 0
+HTTP client, 404: "GET"                ends failed headers: 0
+HTTP client, 503: "GET"                ends failed headers: 0
+HTTP server, 200: "GET"                ends well  headers: 0
+HTTP server, 404: "GET"                ends well  headers: 0
+HTTP server, 503: "GET"                ends failed headers: 0
+RPC: "free"               ends well  headers: 0
+RPC: "free"               ends well  headers: 0
+As before: "http.client GET"    ends well  headers: 2

@@ -1,0 +1,2 @@
+given text:      "{\"colour\":\"red\"}"
+given the value: {"colour":"red"}
