@@ -34,6 +34,7 @@ On the night Sydney's clocks go forward, version 3 answers nine o'clock and vers
 | | What it is |
 |---|---|
 | **[The report](report/How-we-moved-to-Effect-4.md)** | How we did it, how we checked it, and what we learned. Also [as a PDF](report/How-we-moved-to-Effect-4.pdf) |
+| **[The full report](report/The-full-report.pdf)** | The same story in 30 pages, as a PDF: how the work was run, the faults the compiler missed, how we checked for them, and what the move means for security |
 | **[The guide](guide/README.md)** | The move in ten steps, and 48 differences to look up by what you see, each with a fix |
 | **[The examples](examples/README.md)** | 46 pairs of small files that show nearly all of them on both versions, with what they print |
 | **[The codemod](codemod/README.md)** | One codemod in one file, with its test, to start your own from |
