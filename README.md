@@ -1,6 +1,6 @@
-# Moving from Effect 3 to Effect 4
+# Effect-TS v3 to v4 migration
 
-A technical report explaining how we moved our codebase from Effect 3 to Effect 4, as our contribution to [Effect](https://effect.website). It comes from the engineering team at [Cova](https://cova.ai), an AI platform for insurance, and it is for anybody who has the same move ahead.
+A technical report explaining how we moved our TypeScript codebase from Effect-TS v3 to v4, as our contribution to [Effect](https://effect.website). It comes from the engineering team at [Cova](https://cova.ai), an AI platform for insurance, and it is for anybody who has the same move ahead.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/type-errors-dark.svg">
