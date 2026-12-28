@@ -50,4 +50,10 @@ On the night Sydney's clocks go forward, version 3 answers nine o'clock and vers
 
 Effect's makers have their own [migration notes](https://github.com/Effect-TS/effect/blob/effect%404.2.2/MIGRATION.md). Read them first: they say what replaces what, and we don't repeat them. The guide, the examples, the codemod and the skill were written for Effect 3.22.6 and 4.2.2.
 
+## Using this
+
+Everything here is free to use under the [MIT licence](LICENSE), including in commercial work. If it helped you, we'd love a shout-out: link to this repo and mention the engineering team at [Cova](https://cova.ai).
+
+The fonts inside `index.html` keep their own licence, the SIL Open Font License 1.1.
+
 Thank you to everybody who makes Effect.
