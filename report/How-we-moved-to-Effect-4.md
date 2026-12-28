@@ -100,7 +100,7 @@ No codemod can know what such a line was meant to say. "Nine hours later" is rig
 
 **Tests.** A test runs a piece of Cova and checks the result. When the move was finished, 19,739 of our 21,715 test files had passed on version 4 the last time they ran, though not all of them on the last version of the code. The rest had not, most of them because they need a database or a browser with somebody signed in.
 
-**Saved records.** The new version has to read what the old one saved. We gave both versions the same saved records from our own development data, and version 4 read them as version 3 did. It also has to work the other way, in case we ever need to go back. So we gave version 3 a set of 38 records that version 4 had saved, and it read them all.
+**Saved records.** The new version has to read what the old one saved. We gave both versions the same saved records from our own development data, and version 4 read them as version 3 did. We also tried it the other way. We gave version 3 a set of 38 records that version 4 had saved, and it read them all.
 
 **The assistant.** An AI model words its answers differently each time, so we compared what Cova's assistant did. We held the same five conversations with it on both versions. On each it took the same 25 steps, in the same order and with the same outcome.
 
